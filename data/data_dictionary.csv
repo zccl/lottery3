@@ -1,0 +1,15 @@
+﻿file,field,description
+renji_issues.csv,issue,期号
+renji_issues.csv,draw_date,开奖日期
+renji_issues.csv,result_code,14场开奖结果字符串，3=主胜，1=平，0=主负，*=取消/特殊
+renji_issues.csv,renji_sales_yuan,任选9场投注金额，单位元
+renji_issues.csv,renji_winning_bets,任选9场中奖注数
+renji_issues.csv,renji_prize_per_bet_yuan,任选9场单注奖金，单位元
+renji_matches.csv,match_no,期内场次序号，1-14
+renji_matches.csv,home_team,主队
+renji_matches.csv,away_team,客队
+renji_matches.csv,result,单场赛果，3=主胜，1=平，0=主负，*=取消/特殊
+renji_matches.csv,initial_*_pct,新浪欧洲投注初盘比例，可用 --sina-url-map 补充
+renji_matches.csv,avg_*_odds,新浪欧赔总汇平均赔率，可用 --sina-url-map 补充
+renji_matches.csv,max_*_odds,新浪欧赔总汇最高赔率，可用 --sina-url-map 补充
+renji_matches.csv,min_*_odds,新浪欧赔总汇最低赔率，可用 --sina-url-map 补充
